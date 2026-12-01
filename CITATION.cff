@@ -10,6 +10,6 @@ repository-code: "https://github.com/sebastienrousseau/html-generator"
 url: "https://github.com/sebastienrousseau/html-generator"
 license: "Apache-2.0 OR MIT"
 version: 0.0.16
-date-released: "2026-11-01"
+date-released: "2026-12-01"
 abstract: >-
   A Rust library that turns Markdown into accessible, SEO-ready HTML: heading structure, meta tags, WCAG checks, minification and math rendering.
