@@ -5,6 +5,10 @@
 version = "0.0.15"
 audited_as = "0.0.11"
 
+[[unpublished.html-generator]]
+version = "0.0.16"
+audited_as = "0.0.15"
+
 [[publisher.bumpalo]]
 version = "3.20.3"
 when = "2026-05-22"
@@ -20,8 +24,8 @@ user-login = "kivikakk"
 user-name = "Asherah Connor"
 
 [[publisher.comrak]]
-version = "1.1.0"
-when = "2026-11-20"
+version = "1.2.0"
+when = "2026-11-23"
 user-id = 6356
 user-login = "kivikakk"
 user-name = "Asherah Connor"
@@ -123,8 +127,8 @@ user-login = "Darksonn"
 user-name = "Alice Ryhl"
 
 [[publisher.toml]]
-version = "1.2.1+spec-1.1.0"
-when = "2026-11-06"
+version = "1.2.3+spec-1.1.0"
+when = "2026-11-25"
 user-id = 6743
 user-login = "epage"
 user-name = "Ed Page"

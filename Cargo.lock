@@ -719,7 +719,7 @@ checksum = "491194d601b4fa9fac3c9571e014070a0ad1bc3392d1bc10419695196a8b3cc3"
 
 [[package]]
 name = "html-generator"
-version = "0.0.15"
+version = "0.0.16"
 dependencies = [
  "ammonia",
  "comrak 1.2.0",
