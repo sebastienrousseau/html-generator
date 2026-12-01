@@ -31,6 +31,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **`noyalib` pinned at `=0.0.63`** (from `=0.0.58`), `regex` 1.13.2,
   `taiki-e/install-action` 2.90.6 and `astral-sh/setup-uv` 10.4.0, from
   Dependabot.
+- **`toml` 1.2.3** (from 1.2.1, with `toml_parser` 1.1.7) and
+  **`comrak` 1.2.0** (from 1.1.0) in `Cargo.lock` (#111), and
+  `taiki-e/install-action` 2.90.8 (#109), from Dependabot.
+- **Coverage is measured with tarpaulin's `llvm` engine** instead of
+  its default `ptrace` engine (`coverage-engine: llvm` in `ci.yml`).
+  `ptrace` attributes lines through debug information, so a
+  dependency-only update could start counting lines such as `impl`
+  headers and move the Codecov number with no source change.
+- **`fuzz/Cargo.lock` refreshed**: it still resolved html-generator
+  0.0.12, with ammonia 4.1.4 and url 2.5.8 and the five advisories
+  they carry. It now resolves 0.0.16, ammonia 4.2.5 and url 2.5.9,
+  and `cargo audit -f fuzz/Cargo.lock` reports none.
 
 ### Tests
 

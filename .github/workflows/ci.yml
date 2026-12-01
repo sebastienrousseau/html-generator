@@ -39,6 +39,11 @@ jobs:
       # for that module. The codecov.yml `ignore` list mirrors this
       # glob.
       coverage-exclude: 'tests/*,benches/*,examples/*,build.rs,src/yaml/*,src/wasm.rs'
+      # tarpaulin's default ptrace engine attributes lines through debug
+      # info, so a dependency-only update can start counting lines such
+      # as `impl` headers and move the Codecov number with no source
+      # change. The llvm engine counts what the compiler instrumented.
+      coverage-engine: llvm
     secrets:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
