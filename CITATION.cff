@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Rousseau
     given-names: Sebastien
-    email: sebastian.rousseau@gmail.com
+    email: sebastienrousseau@users.noreply.github.com
 repository-code: "https://github.com/sebastienrousseau/html-generator"
 url: "https://github.com/sebastienrousseau/html-generator"
 license: "Apache-2.0 OR MIT"
