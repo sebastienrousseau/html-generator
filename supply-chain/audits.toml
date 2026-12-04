@@ -79,6 +79,12 @@ criteria = "safe-to-deploy"
 version = "0.1.9"
 notes = "Full audit of memchr-n 0.1.9 (24 files, 8 .rs files, 5447 lines of Rust): 59 lines mention unsafe (most in src/search.rs: 29, src/vector/mod.rs: 16, src/swar/mod.rs: 10, src/lib.rs: 4); no build.rs; dependencies: fearless_simd, fearless_simd_macros."
 
+[[audits.pin-project-lite]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "0.2.17 -> 0.2.19"
+notes = "Delta reviewed with Claude Code at the maintainer's direction. The library change is confined to the macro_rules in src/lib.rs: stricter compile-time checks that reject project_replace with PinnedDrop, a handwritten Drop when PinnedDrop is cfg-disabled, PinnedDrop for a different type, and unsupported names in #[project(!Unpin)] (the 0.2.19 changelog). The existing Pin::new_unchecked in the generated drop moved unchanged; the new unsafe marker trait GeneratedDrop has no runtime behaviour. No build.rs, no new runtime dependency (dev-dependencies only: +build-context, -rustversion), no I/O, env, process or network use."
+
 [[audits.pulldown-cmark]]
 who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 criteria = "safe-to-run"
