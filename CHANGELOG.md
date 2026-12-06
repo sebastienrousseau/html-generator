@@ -5,6 +5,16 @@ All notable changes to **html-generator** are recorded in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **The API docs move to docs.html-generator.co**, on Cloudflare Workers instead
+  of GitHub Pages, through the shared `docs.yml` with `host: cloudflare`.
+  `/` and `/html_generator` answer with a 301 to `/html_generator/index.html`, every
+  page gets security headers, a missing page gets a 404 status, and
+  doc.html-generator.co answers with a 301 to the same path on docs.html-generator.co.
+
 ## [0.0.16] - 2026-12-01
 
 ### Security
