@@ -12,7 +12,7 @@ description = """
 A robust Rust library designed for transforming Markdown into SEO-optimized, accessible HTML. Featuring front matter extraction, custom header processing, table of contents generation, and performance optimization for web projects of any scale.
 """
 homepage = "https://html-generator.co/"
-documentation = "https://doc.html-generator.co/html_generator/"
+documentation = "https://docs.html-generator.co/html_generator/"
 repository = "https://github.com/sebastienrousseau/html-generator"
 readme = "README.md"
 autoexamples = false
