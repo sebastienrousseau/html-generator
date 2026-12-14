@@ -19,6 +19,12 @@ criteria = "safe-to-deploy"
 delta = "4.2.3 -> 4.2.4"
 notes = "Delta 4.2.3 -> 4.2.4: unsafe-mentioning lines +0/-0; no build.rs; no dependency added or dropped. Security release for RUSTSEC-2026-0373: match CSS url() case-insensitively."
 
+[[audits.ammonia]]
+who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
+criteria = "safe-to-deploy"
+delta = "4.2.5 -> 4.2.6"
+notes = "Delta 4.2.5 -> 4.2.6 (7 files, +947/-202; 4 .rs files): unsafe-mentioning lines +0/-0; no build.rs; no dependency added or dropped. Sanitizes URLs in srcset (src/srcset.rs), cite attributes, and nested CSS functions, and replaces RefCell<Vec<Handle>> children with Cell<Option<Handle>> sibling links in rcdom.rs to fix quadratic table foster-parenting."
+
 [[audits.comrak]]
 who = "Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"
 criteria = "safe-to-deploy"
