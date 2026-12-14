@@ -17,22 +17,15 @@ user-login = "fitzgen"
 user-name = "Nick Fitzgerald"
 
 [[publisher.comrak]]
-version = "0.56.0"
-when = "2026-10-06"
-user-id = 6356
-user-login = "kivikakk"
-user-name = "Asherah Connor"
-
-[[publisher.comrak]]
-version = "1.2.0"
-when = "2026-11-23"
+version = "1.4.0"
+when = "2026-12-09"
 user-id = 6356
 user-login = "kivikakk"
 user-name = "Asherah Connor"
 
 [[publisher.noyalib]]
-version = "0.0.63"
-when = "2026-11-19"
+version = "0.0.65"
+when = "2026-12-08"
 trusted-publisher = "github:sebastienrousseau/noyalib"
 
 [[publisher.phf]]
