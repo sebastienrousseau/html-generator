@@ -28,6 +28,10 @@ criteria = "safe-to-run"
 version = "4.2.5"
 criteria = "safe-to-deploy"
 
+[[exemptions.ammonia]]
+version = "4.2.9"
+criteria = "safe-to-deploy"
+
 [[exemptions.anstream]]
 version = "1.0.0"
 criteria = "safe-to-deploy"
@@ -592,8 +596,16 @@ criteria = "safe-to-run"
 version = "2.0.21"
 criteria = "safe-to-deploy"
 
+[[exemptions.thiserror]]
+version = "2.0.24"
+criteria = "safe-to-deploy"
+
 [[exemptions.thiserror-impl]]
 version = "2.0.21"
+criteria = "safe-to-deploy"
+
+[[exemptions.thiserror-impl]]
+version = "2.0.24"
 criteria = "safe-to-deploy"
 
 [[exemptions.time]]
@@ -614,6 +626,10 @@ criteria = "safe-to-deploy"
 
 [[exemptions.tinyvec]]
 version = "1.12.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.tokio]]
+version = "1.55.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.tokio-macros]]
